@@ -26,7 +26,7 @@
 * Returns all projects, tasks, users and resources associated with a specific tag
 
 `POST api/tags/create/:tagType/
-* Creates a new tag in the database with the indicated :tagType. tagType can be set to 'team', 'project', or 'task'. 
+* Creates a new tag in the database with the indicated :tagType. tagType can be set to 'project' or 'task'. 
 
 `POST api/tags/:tagId/add/:objectType/:objectId`
 * Creates new tag association in database for the object described in :objectType and :objectId wildcards.
