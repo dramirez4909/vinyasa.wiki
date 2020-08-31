@@ -17,9 +17,7 @@ NewSessionForm
 "signup"
 NewUserSignUpForm
 
-"\Sublime Text 3\Packages\User"
 
-""cmd": ["perl", "sqlbuild.pl", "-s", "$file" ],
-"working_dir": "c:\\GitHub\\Sql-mk-builder\\""
+
 
 
