@@ -1,3 +1,4 @@
+```javascript
 entities: {
  organizations: {
   id: 1,
@@ -58,3 +59,4 @@ entities: {
  }
  
 }
+```
